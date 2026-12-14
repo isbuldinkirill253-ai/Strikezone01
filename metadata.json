@@ -1,0 +1,6 @@
+{
+  "name": "StrikeZone GO",
+  "description": "Тактический 3D-шутер от первого лица для телефона и ПК с режимом закладки бомбы, ботами и сенсорным управлением.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
